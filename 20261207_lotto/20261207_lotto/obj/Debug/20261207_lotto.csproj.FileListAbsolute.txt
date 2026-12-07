@@ -1,0 +1,10 @@
+H:\AAF\20261207_lotto\20261207_lotto\bin\Debug\20261207_lotto.exe.config
+H:\AAF\20261207_lotto\20261207_lotto\bin\Debug\20261207_lotto.exe
+H:\AAF\20261207_lotto\20261207_lotto\bin\Debug\20261207_lotto.pdb
+H:\AAF\20261207_lotto\20261207_lotto\obj\Debug\20261207_lotto.csproj.AssemblyReference.cache
+H:\AAF\20261207_lotto\20261207_lotto\obj\Debug\_20261207_lotto.Form1.resources
+H:\AAF\20261207_lotto\20261207_lotto\obj\Debug\_20261207_lotto.Properties.Resources.resources
+H:\AAF\20261207_lotto\20261207_lotto\obj\Debug\20261207_lotto.csproj.GenerateResource.cache
+H:\AAF\20261207_lotto\20261207_lotto\obj\Debug\20261207_lotto.csproj.CoreCompileInputs.cache
+H:\AAF\20261207_lotto\20261207_lotto\obj\Debug\20261207_lotto.exe
+H:\AAF\20261207_lotto\20261207_lotto\obj\Debug\20261207_lotto.pdb

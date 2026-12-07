@@ -1,0 +1,7 @@
+C:\Users\KispalViktor\Documents\iktpm\2026.09.21_Számonkérés\2026.09.21_Számonkérés\bin\Debug\2026.09.21_Számonkérés.exe.config
+C:\Users\KispalViktor\Documents\iktpm\2026.09.21_Számonkérés\2026.09.21_Számonkérés\bin\Debug\2026.09.21_Számonkérés.exe
+C:\Users\KispalViktor\Documents\iktpm\2026.09.21_Számonkérés\2026.09.21_Számonkérés\bin\Debug\2026.09.21_Számonkérés.pdb
+C:\Users\KispalViktor\Documents\iktpm\2026.09.21_Számonkérés\2026.09.21_Számonkérés\obj\Debug\2026.09.21_Számonkérés.csproj.AssemblyReference.cache
+C:\Users\KispalViktor\Documents\iktpm\2026.09.21_Számonkérés\2026.09.21_Számonkérés\obj\Debug\2026.09.21_Számonkérés.csproj.CoreCompileInputs.cache
+C:\Users\KispalViktor\Documents\iktpm\2026.09.21_Számonkérés\2026.09.21_Számonkérés\obj\Debug\2026.09.21_Számonkérés.exe
+C:\Users\KispalViktor\Documents\iktpm\2026.09.21_Számonkérés\2026.09.21_Számonkérés\obj\Debug\2026.09.21_Számonkérés.pdb

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KispalViktor\\Documents\\iktpm\\2026.09.21_Sz\u00E1monk\u00E9r\u00E9s\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{867427E5-DE30-43C9-9937-AC20722460E7}|2026.09.21_Sz\u00E1monk\u00E9r\u00E9s\\2026.09.21_Sz\u00E1monk\u00E9r\u00E9s.csproj|c:\\users\\kispalviktor\\documents\\iktpm\\2026.09.21_sz\u00E1monk\u00E9r\u00E9s\\2026.09.21_sz\u00E1monk\u00E9r\u00E9s\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{867427E5-DE30-43C9-9937-AC20722460E7}|2026.09.21_Sz\u00E1monk\u00E9r\u00E9s\\2026.09.21_Sz\u00E1monk\u00E9r\u00E9s.csproj|solutionrelative:2026.09.21_sz\u00E1monk\u00E9r\u00E9s\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\KispalViktor\\Documents\\iktpm\\2026.09.21_Sz\u00E1monk\u00E9r\u00E9s\\2026.09.21_Sz\u00E1monk\u00E9r\u00E9s\\Program.cs",
+              "RelativeDocumentMoniker": "2026.09.21_Sz\u00E1monk\u00E9r\u00E9s\\Program.cs",
+              "ToolTip": "C:\\Users\\KispalViktor\\Documents\\iktpm\\2026.09.21_Sz\u00E1monk\u00E9r\u00E9s\\2026.09.21_Sz\u00E1monk\u00E9r\u00E9s\\Program.cs*",
+              "RelativeToolTip": "2026.09.21_Sz\u00E1monk\u00E9r\u00E9s\\Program.cs*",
+              "ViewState": "AgIAAFUAAAAAAAAAAADwv2kAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T08:09:13.844Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

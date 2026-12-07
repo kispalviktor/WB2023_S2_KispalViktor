@@ -1,0 +1,7 @@
+C:\Users\KispalViktor\Documents\iktpm\2026_09_14_Tetelek\2026_09_14_Tetelek\bin\Debug\2026_09_14_Tetelek.exe.config
+C:\Users\KispalViktor\Documents\iktpm\2026_09_14_Tetelek\2026_09_14_Tetelek\bin\Debug\2026_09_14_Tetelek.exe
+C:\Users\KispalViktor\Documents\iktpm\2026_09_14_Tetelek\2026_09_14_Tetelek\bin\Debug\2026_09_14_Tetelek.pdb
+C:\Users\KispalViktor\Documents\iktpm\2026_09_14_Tetelek\2026_09_14_Tetelek\obj\Debug\2026_09_14_Tetelek.csproj.AssemblyReference.cache
+C:\Users\KispalViktor\Documents\iktpm\2026_09_14_Tetelek\2026_09_14_Tetelek\obj\Debug\2026_09_14_Tetelek.csproj.CoreCompileInputs.cache
+C:\Users\KispalViktor\Documents\iktpm\2026_09_14_Tetelek\2026_09_14_Tetelek\obj\Debug\2026_09_14_Tetelek.exe
+C:\Users\KispalViktor\Documents\iktpm\2026_09_14_Tetelek\2026_09_14_Tetelek\obj\Debug\2026_09_14_Tetelek.pdb
